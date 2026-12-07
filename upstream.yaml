@@ -3,7 +3,7 @@ upstream:
   type: "monorepo"
   source: https://github.com/chipsalliance/caliptra-rtl
   path: src/uart
-  commit: e0657a2cf1dfbb38c064992c5f1061184d5191b8
+  commit: 39751d4d724f86aab9af0b4862348659121c920d
 import:
   rtl:
     - path: "rtl"
